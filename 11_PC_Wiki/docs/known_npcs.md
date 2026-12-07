@@ -1,15 +1,15 @@
 # Known NPCs
 
-A quick reference to recurring contacts and people involved in the current Gray Hollow investigation. Earlier acquaintances and defeated foes remain in the [session recaps](session_recaps/session_001.md).
+A quick reference to recurring contacts and people involved in the campaign. Earlier acquaintances and defeated foes remain in the [session recaps](session_recaps/session_001.md).
 
 ## Recurring Contacts
 
 | Name | What the Party Knows |
 |---|---|
-| **Elaris Vaunthel** | The party's scholar contact in Everlund and a source of fragment research, containment, and crafting help. The party witnessed the Farstep fragment join his gathered crystalline core. He accompanied them to Gray Hollow, protected their camp, supplied the struggling inn, and is investigating the town's wards. He also promised to investigate Seraphine's disappearance. In Gray Hollow he was gravely injured while extracting the temple fragment. The party later found him recovering in Thalira's sanctuary and learned the two worked together long ago; Elaris plans to keep gathering fragments despite her objections. |
+| **Elaris Vaunthel** | The party's scholar contact in Everlund and a source of fragment research, containment, and crafting help. The party witnessed the Farstep fragment join his gathered crystalline core. He accompanied them to Gray Hollow, protected their camp, supplied the struggling inn, and is investigating the town's wards. He also promised to investigate Seraphine's disappearance. In Gray Hollow he was gravely injured while extracting the temple fragment. The party later found him recovering in Thalira's sanctuary and learned the two worked together long ago; Elaris confessed that he, Thalira, and others caused the Fall while attempting to heal pre-existing wounds in the world. He does not know whether his other former colleagues survive. He is recovering at Moongleam Tower and plans to keep gathering fragments despite Thalira's objections. |
 | **Tovin Reed** | Elaris's cheerful, capable carriage driver and a familiar contact from the party's earlier expeditions. |
 
-## Gray Hollow — Current Contacts
+## Gray Hollow — Contacts
 
 | Name | What the Party Knows |
 |---|---|
@@ -23,6 +23,6 @@ Professor Squanchius Maximus Thee Third, Elaris's colleague who joined the exped
 
 ## Thalira — The Warden
 
-**Thalira** aided the party during the temple disaster and then escorted injured Elaris to a hidden sanctuary beneath Gray Hollow. She has maintained that ancient home for a long time and was once close to Elaris; they worked together in the distant past. She has sealed the newly recovered Gray Hollow fragment and opposes his plan to gather and reunite fragments. At the Session 15 cliffhanger, she told the party to leave and summoned a protective armored spirit.
+**Thalira** aided the party during the temple disaster and then escorted injured Elaris to a hidden sanctuary beneath Gray Hollow. She has maintained that ancient home for a long time and was once close to Elaris; they worked together in the distant past. She has sealed the newly recovered Gray Hollow fragment and opposes his plan to gather and reunite fragments. She fought the party in her sanctuary, then escaped by magic with her sealed fragment. Elaris confirmed that she participated in the ritual that caused the Fall.
 
 [Read what the party overheard between Elaris and Thalira](thalira_elaris_conversation.md).

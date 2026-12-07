@@ -228,6 +228,14 @@ They found **Elaris**, still gravely injured but being cared for, speaking with 
 
 The conversation left the party with questions rather than answers. Just how much of Elaris's history remained untold? What promise did these two old companions share? Before they could learn more, Thalira realized she was being watched. Her concern hardened into a warning: **leave Elaris behind, abandon the quest, and get out of her home.** She was prepared to fight to make them listen.
 
-**Current story position:** Deep within Warden's Hollow, the party faces a very real threat from Thalira, with the wounded Elaris caught between them. The confrontation is about to become a battle.
+#### The Warden's Retreat
 
-[Read Session 015's recap](session_recaps/session_015.md) · [Revisit Elaris and Thalira's conversation](thalira_elaris_conversation.md).
+After overcoming Thalira's celestial guardians, the adventurers forced the Warden to retreat. She escaped with her sealed fragment. In the aftermath, Elaris confessed that he, Thalira, and others had caused the Fall while attempting to harness otherworldly power to heal the world's ancient wounds. Though Thalira fears repeating their mistake, Elaris remains convinced that gathering the fragments offers a chance to repair the damage.
+
+### Arc 5 — The Blackwater Trail
+
+Returning to Everlund, the adventurers enjoyed a welcome period of peace while Elaris recovered. Their respite ended when a messenger investigating the disappearance of Leonidus's family discovered unusual Starved Eye activity along forgotten roads.
+
+Following the reports, the party encountered a landscape suffering from mysterious environmental changes. After overcoming altered wildlife and a Starved Eye reconnaissance patrol, they recovered documents revealing an organized expedition targeting an ancient underground facility. With a siege scheduled to begin that evening, the adventurers now press onward toward their next challenge.
+
+[Read Session 016's recap](session_recaps/session_016.md) · [Revisit Elaris and Thalira's conversation](thalira_elaris_conversation.md).

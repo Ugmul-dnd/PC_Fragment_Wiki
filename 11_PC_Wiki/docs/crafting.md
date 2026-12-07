@@ -42,7 +42,7 @@ Add one extra damage die to a weapon. Choose its damage type with the DM when cr
 - Each weapon can have **only one Resonant damage rider**.
 - Each weapon has its own limit. Two separately augmented weapons can each activate on the same turn.
 - A reaction attack on another creature's turn can activate the rider again, even if you used it on your own turn.
-- A larger die replaces the previous die.
+- A larger die replaces the previous die. Spending additional Remnants increases the size of that single die (1d6 → 1d8 → 1d10); it does not add more dice. Existing magic items with their own damage properties, such as Flame Tongue, are separate approved item transformations.
 
 ### Uncapping a Weapon
 

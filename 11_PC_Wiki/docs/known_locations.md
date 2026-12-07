@@ -2,17 +2,21 @@
 
 A quick reference to the current investigation, the party's home base, and major places from earlier adventures. See the [session recaps](session_recaps/session_001.md) for detailed routes, rooms, and encounters.
 
-## Gray Hollow — Current Arc
+## The Blackwater Road — Current Expedition
+
+An isolated region of old roads, wooded hills, and streams where the party encountered strange corrosion, altered vegetation, and an Ankheg brood. Starved Eye expedition records point to an underground facility accessible through a hillside tunnel; a siege is planned for that evening.
+
+## Gray Hollow — Previous Expedition
 
 ### Gray Hollow
 
 A town isolated by supernatural mist. Trade has nearly stopped, food is running short, and residents who try to leave describe losing their way or returning with gaps in their memories. Outside the walls, the party felt pressure to flee; inside, that feeling became unnaturally reassuring.
 
-The party defeated mist-born Wardens and a spectral dragon at the gate before being admitted. Unexplained bell sounds and restricted access to the old temple are the current leads.
+The party defeated mist-born Wardens and a spectral dragon at the gate before being admitted. After the fragment was removed, the mist and familiar protective presence faded.
 
 ### The Muffled Bell
 
-Hessa Brant's inn and the party's current lodging. The group recovered here after the gate battle, and Elaris donated provisions to help with the shortages. It is a useful place to speak with residents and regroup.
+Hessa Brant's inn and the party's former lodging. The group recovered here after the gate battle, and Elaris donated provisions to help with the shortages. It is a useful place to speak with residents and regroup.
 
 ### Gray Hollow Temple
 
@@ -22,7 +26,7 @@ An old temple with restricted entry, two guards, and faintly glowing ward lines.
 
 ### Warden's Hollow
 
-A vast underground complex beneath Gray Hollow's ruined temple. The party passed ancient Bell Vaults, old shelters, root-covered containment chambers, and a gateway defended by Warden Guardians. Beyond the gate, the halls were carefully maintained and clearly inhabited. **Thalira's inner sanctuary** lies here, where the group found her tending injured Elaris and sealing the temple fragment.
+A vast underground complex beneath Gray Hollow's ruined temple. The party passed ancient Bell Vaults, old shelters, root-covered containment chambers, and a gateway defended by Warden Guardians. Beyond the gate, the halls were carefully maintained and clearly inhabited. **Thalira's inner sanctuary** lies here, where the group found her tending injured Elaris and sealing the temple fragment. Thalira later escaped with the sealed fragment after fighting the party.
 
 ## Everlund — Home Base
 

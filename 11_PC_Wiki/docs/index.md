@@ -19,8 +19,8 @@ This wiki is here to help the party remember the story, people, places, clues, a
 
 ## Current Table Position
 
-**Arc 4 — Gray Hollow / Warden's Hollow.** The party remains **level 6** and has descended beneath the ruined temple through Bell Vaults, root-choked containment chambers, and an ancient defended gateway. Deep inside the maintained sanctuary, the group overheard **Elaris and Thalira** discussing their long friendship, the fragments, and how much Elaris has not yet explained.
+The party is **level 7** and following the Blackwater Road after returning from Gray Hollow. Elaris has confessed his role in the Fall, and Thalira escaped with her sealed fragment. Professor Squanchious is assisting Elaris in Everlund.
 
-**Where we stopped:** Thalira has noticed the party, taken the sealed Gray Hollow fragment beneath her cloak, and summoned a luminous armored guardian. Elaris remains badly injured. **Initiative has not yet been rolled.**
+**Where we stopped:** The party defeated a Starved Eye reconnaissance patrol and recovered maps and orders pointing to an underground facility. A siege is scheduled to begin that evening.
 
-[Read Session 015 — Beneath the Bells](session_recaps/session_015.md) · [Elaris and Thalira's conversation summary](thalira_elaris_conversation.md).
+[Read Session 016 — The Blackwater Trail](session_recaps/session_016.md) · [Elaris and Thalira's conversation summary](thalira_elaris_conversation.md).

@@ -57,7 +57,13 @@ These are player-facing mysteries the party may want to remember.
 
 * What were the ancient Wardens protecting or containing beneath Gray Hollow?
 * Why did the oppressive mist and the temple's familiar protective feeling disappear?
-* What is Thalira's shared history with Elaris?
-* What did she mean when she asked him to begin with what he remembers?
+* Who else participated in the ritual that caused the Fall, and are they still alive?
+* What exactly crossed into the world during that ritual?
 * Can gathering the fragments heal the world without creating something worse?
-* What will happen when the party confronts Thalira in her own sanctuary?
+* Where has Thalira gone with the sealed fragment?
+
+## The Blackwater Trail
+
+* What is causing the strange changes to wildlife, vegetation and stone?
+* What is the Starved Eye seeking inside the underground facility?
+* Who occupies the facility, and why is the Starved Eye preparing a siege?

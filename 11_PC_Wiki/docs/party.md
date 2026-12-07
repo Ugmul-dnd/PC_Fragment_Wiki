@@ -1,8 +1,8 @@
 # Active Party
 
-Current party level: **6** (following the victory at Farstep Works).
+Current party level: **7**.
 
-Current party on the Gray Hollow expedition: **5** (Rhaegar is temporarily away on a separate assignment)
+Current Blackwater expedition: **4** adventurers. Professor Squanchius remains at Moongleam Tower assisting Elaris; Rhaegar is away on a separate assignment.
 
 | Player | Character | Class |
 |---|---|---|
@@ -28,19 +28,35 @@ Current party on the Gray Hollow expedition: **5** (Rhaegar is temporarily away 
 - The group recovered the Farstep fragment and witnessed it merge with Elaris's gathered core.
 - Professor Squanchius, an established colleague of Elaris, joined the party on the way to Gray Hollow.
 - The party survived the temple extraction and the Muffled Bell siege; Thalira escorted the injured Elaris away with the newly extracted Gray Hollow fragment.
-- The current party is sheltered at the Muffled Bell and resumes the next morning. The previously gathered fragment core remains secured in Elaris's warded travel case in the carriage.
+- The party recovered Elaris from Thalira's sanctuary; Thalira escaped with her sealed fragment. The previously gathered core remained safe.
+- After returning to Everlund and reaching level 7, the adventurers investigated the Blackwater Road and defeated a Starved Eye reconnaissance patrol. Recovered maps point toward an underground facility.
 
 ## Current Notable Gear
 
-| Character | Known Item Updates |
-|---|---|
-| Wazeau deLierre | +1 Moon Sickle |
-| Kal Kholin | +1 Greatsword, Adamantine Plate, Elaris containment case |
-| Aiaia Dulcinea | +1 Longsword |
-| Leonidus Deneith | Adamantine Plate |
-| Rhaegar Phiarlan | Bracers of Archery |
+This is a reference to major known equipment, not a complete character inventory.
 
-Party-held items also include a +1 Halberd, Candle of the Deep, Bag of Holding, **Ring of Spell Storing**, and one minor Resonant Remnant from Farstep Works. Aiaia used the ring for stored healing spells during the Gray Hollow journey; its current stored spells should be checked with the player. The Horn of Blasting recovered at Redmark was destroyed when it exploded during the Waymark Supply Shed fight.
+| Character | Known Major Items |
+|---|---|
+| Wazeau deLierre | +1 Moon Sickle (additional healing increased to 1d6), +1 Shield, Studded Leather Armor |
+| Kal Kholin | +1 Greatsword, Adamantine Plate |
+| Aiaia Dulcinea | +1 Longsword, +1 Studded Leather Armor, Ring of Protection, Ring of Spell Storing |
+| Leonidus Deneith | Adamantine Plate, Flame Tongue Halberd (replaces +1 Halberd), Luckstone |
+| Rhaegar Phiarlan (away) | Bracers of Archery |
+
+### Shared Party Resources
+
+| Item | Quantity / Notes |
+|---|---|
+| Gold | Approximately 5,000 gp |
+| Resonant Remnant | 1 available |
+| Bag of Holding | 1 |
+| Candle of the Deep | 1 |
+| Fragment containment case | Available for the expedition |
+| Sending Stones | 1 pair |
+| Rope of Entanglement | 1 |
+| Spell scrolls | Aid, Lesser Restoration, Dispel Magic (last recorded recovery; usage not verified) |
+
+The Ring of Spell Storing is used by Aiaia; check its current stored spells with the player. Leonidus's Flame Tongue Halberd adds 2d6 fire damage while ignited and no longer has the former +1 bonus. The Horn of Blasting was destroyed at Waymark Crossing.
 
 ## Familiar And Companions
 
