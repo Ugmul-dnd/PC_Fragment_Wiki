@@ -236,6 +236,12 @@ After overcoming Thalira's celestial guardians, the adventurers forced the Warde
 
 Returning to Everlund, the adventurers enjoyed a welcome period of peace while Elaris recovered. Their respite ended when a messenger investigating the disappearance of Leonidus's family discovered unusual Starved Eye activity along forgotten roads.
 
-Following the reports, the party encountered a landscape suffering from mysterious environmental changes. After overcoming altered wildlife and a Starved Eye reconnaissance patrol, they recovered documents revealing an organized expedition targeting an ancient underground facility. With a siege scheduled to begin that evening, the adventurers now press onward toward their next challenge.
+Following the reports, the party encountered a landscape suffering from mysterious environmental changes. After overcoming altered wildlife and a Starved Eye reconnaissance patrol, they recovered documents revealing an organized expedition targeting an ancient underground facility. The orders called for a siege that very evening.
 
 [Read Session 016's recap](session_recaps/session_016.md) · [Revisit Elaris and Thalira's conversation](thalira_elaris_conversation.md).
+
+### The Siege of Blackvein
+
+On the road, the party met Nisha, a tiefling bard, and Bramwell, a monk returning to his home in Blackvein. They arrived just as Starved Eye artillery drove Maelor Veyn and his enormous centipede back behind the gates. The six captured the cannon, turned it on the command tent and destroyed the siege golem before it could breach the city. Nearly out of spells, they stepped through the gates with one question still unanswered. What had the Starved Eye come here to find?
+
+[Session 017 — The Siege of Blackvein](session_recaps/session_017.md)
