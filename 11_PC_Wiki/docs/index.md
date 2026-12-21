@@ -19,8 +19,8 @@ This wiki is here to help the party remember the story, people, places, clues, a
 
 ## Current Table Position
 
-The party is **level 7** and following the Blackwater Road after returning from Gray Hollow. Elaris has confessed his role in the Fall, and Thalira escaped with her sealed fragment. Professor Squanchious is assisting Elaris in Everlund.
+The **level 7** party has reached **Blackvein**. Nisha, a tiefling bard, joined the adventurers on the road. Together with Bramwell, her local guide, they broke the Starved Eye siege.
 
-**Where we stopped:** The party defeated a Starved Eye reconnaissance patrol and recovered maps and orders pointing to an underground facility. A siege is scheduled to begin that evening.
+**Where we stopped:** The gates opened just before midnight. A grateful guard welcomed the six inside, and Bramwell pointed the way to the Hearth Below.
 
-[Read Session 016 — The Blackwater Trail](session_recaps/session_016.md) · [Elaris and Thalira's conversation summary](thalira_elaris_conversation.md).
+[Session 017 — The Siege of Blackvein](session_recaps/session_017.md) · [Story So Far](story_so_far.md) · [Elaris and Thalira's conversation summary](thalira_elaris_conversation.md).
