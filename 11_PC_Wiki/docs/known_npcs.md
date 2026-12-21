@@ -2,6 +2,12 @@
 
 A quick reference to recurring contacts and people involved in the campaign. Earlier acquaintances and defeated foes remain in the [session recaps](session_recaps/session_001.md).
 
+## Blackvein
+
+### Maelor Veyn
+
+The party saw Maelor ride an enormous armored centipede through the Starved Eye ranks. He led the city's counterattack until cannon fire forced the defenders back through the gates.
+
 ## Recurring Contacts
 
 | Name | What the Party Knows |
