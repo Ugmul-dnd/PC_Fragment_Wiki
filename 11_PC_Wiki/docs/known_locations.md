@@ -2,9 +2,13 @@
 
 A quick reference to the current investigation, the party's home base, and major places from earlier adventures. See the [session recaps](session_recaps/session_001.md) for detailed routes, rooms, and encounters.
 
-## The Blackwater Road — Current Expedition
+## Blackvein — Current Expedition
 
-An isolated region of old roads, wooded hills, and streams where the party encountered strange corrosion, altered vegetation, and an Ankheg brood. Starved Eye expedition records point to an underground facility accessible through a hillside tunnel; a siege is planned for that evening.
+An underground city built into the walls of an enormous cavern. The party broke the Starved Eye siege outside its gates and entered late that night. Bramwell pointed them toward **the Hearth Below**, a nearby inn where they could rest.
+
+## The Blackwater Road
+
+An isolated region of old roads, wooded hills, and streams where the party encountered strange corrosion, altered vegetation, and an Ankheg brood. Maps recovered from a Starved Eye patrol led the party through a hillside tunnel to Blackvein.
 
 ## Gray Hollow — Previous Expedition
 
