@@ -65,5 +65,9 @@ These are player-facing mysteries the party may want to remember.
 ## The Blackwater Trail
 
 * What is causing the strange changes to wildlife, vegetation and stone?
-* What is the Starved Eye seeking inside the underground facility?
-* Who occupies the facility, and why is the Starved Eye preparing a siege?
+
+## Blackvein
+
+* What brought the Starved Eye to Blackvein? The cannon blast destroyed any papers in the command tent.
+* Who is Maelor Veyn, and how did he come to ride an enormous armored centipede?
+* How badly did the bombardment damage the city beyond the gates?
